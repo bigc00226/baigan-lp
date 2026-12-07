@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>梅岩（ばいがん）｜URLを入れるだけで、1社ずつの営業文章をAIが下書き</title>
+  <meta name="description" content="営業したい会社のURLを入れるだけ。AIが相手のサイトと最近の動きを調べ、課題に合わせた営業文章（フォーム用・メール用・電話の台本）の下書きと、会社として公開している問い合わせ先を用意します。無料のプランは毎月5社まで、カード登録不要。">
+  <!-- DEMO: デザイン提案用のデモのため、検索エンジンに載せない設定です。本番では削除してください。 -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#FFF8F8">
+  <meta name="format-detection" content="telephone=no">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="梅岩（ばいがん）">
+  <meta property="og:title" content="梅岩（ばいがん）｜テンプレの一斉送信から、1社ずつの提案へ。">
+  <meta property="og:description" content="営業したい会社のURLを入れるだけ。AIが相手を調べ、課題に合わせた営業文章の下書きを作ります。">
+  <!-- 公開後、og:image は絶対URL（https://〜/assets/img/ogp.png）に置き換えてください -->
+  <meta property="og:image" content="/assets/img/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "梅岩（ばいがん）",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "url": "https://baigan.third-hero.co.jp/",
+    "description": "営業したい会社のURLを入れると、AIが相手のサイトを調べ、課題に合わせた営業文章の下書きを作るサービス。",
+    "publisher": { "@type": "Organization", "name": "株式会社THIRD HERO", "url": "https://third-hero.co.jp/" },
+    "offers": [
+      { "@type": "Offer", "name": "無料", "price": "0", "priceCurrency": "JPY" },
+      { "@type": "Offer", "name": "スタンダード", "price": "4980", "priceCurrency": "JPY",
+        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "4980", "priceCurrency": "JPY", "unitCode": "MON", "valueAddedTaxIncluded": false } },
+      { "@type": "Offer", "name": "チーム", "price": "14800", "priceCurrency": "JPY",
+        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "14800", "priceCurrency": "JPY", "unitCode": "MON", "valueAddedTaxIncluded": false } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- SVG sprite: Material 3 Expressive shapes, logo mark and icons (Material Symbols Rounded style) -->
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="shape-ume" viewBox="0 0 100 100"><path d="M27.69 19.29A22.55 22.55 0 0 1 72.31 19.29A22.55 22.55 0 0 1 86.1 61.73A22.55 22.55 0 0 1 50 87.96A22.55 22.55 0 0 1 13.9 61.73A22.55 22.55 0 0 1 27.69 19.29Z"/></symbol>
+    <symbol id="shape-flower6" viewBox="0 0 100 100"><path d="M29.06 13.74A22.83 22.83 0 0 1 70.94 13.74A22.83 22.83 0 0 1 91.88 50A22.83 22.83 0 0 1 70.94 86.26A22.83 22.83 0 0 1 29.06 86.26A22.83 22.83 0 0 1 8.12 50A22.83 22.83 0 0 1 29.06 13.74Z"/></symbol>
+    <symbol id="shape-clover" viewBox="0 0 100 100"><path d="M50 9.89A29.41 29.41 0 0 1 90.11 50A29.41 29.41 0 0 1 50 90.11A29.41 29.41 0 0 1 9.89 50A29.41 29.41 0 0 1 50 9.89Z"/></symbol>
+    <symbol id="shape-bun" viewBox="0 17 100 66"><path d="M50 23.54A32 32 0 1 1 50 76.46A32 32 0 1 1 50 23.54Z"/></symbol>
+    <symbol id="shape-cookie" viewBox="0 0 100 100"><path d="M50 0C51.69 0 53.49 0.92 55.06 1.9C56.62 2.88 57.98 4.76 59.38 5.89C60.77 7.02 61.93 8.18 63.43 8.67C64.92 9.15 66.55 8.9 68.34 8.81C70.13 8.71 72.34 7.99 74.18 8.12C76.02 8.24 78.03 8.56 79.39 9.55C80.75 10.54 81.68 12.35 82.36 14.06C83.05 15.77 83.04 18.09 83.51 19.83C83.98 21.56 84.23 23.18 85.16 24.46C86.08 25.73 87.55 26.47 89.05 27.45C90.56 28.43 92.77 29.15 94.18 30.33C95.6 31.51 97.03 32.95 97.55 34.55C98.07 36.15 97.76 38.15 97.31 39.94C96.86 41.73 95.49 43.61 94.85 45.29C94.2 46.96 93.46 48.43 93.46 50C93.46 51.57 94.2 53.04 94.85 54.71C95.49 56.39 96.86 58.27 97.31 60.06C97.76 61.85 98.07 63.85 97.55 65.45C97.03 67.05 95.6 68.49 94.18 69.67C92.77 70.85 90.56 71.57 89.05 72.55C87.55 73.53 86.08 74.27 85.16 75.54C84.23 76.82 83.98 78.44 83.51 80.17C83.04 81.91 83.05 84.23 82.36 85.94C81.68 87.65 80.75 89.46 79.39 90.45C78.03 91.44 76.02 91.76 74.18 91.88C72.34 92.01 70.13 91.29 68.34 91.19C66.55 91.1 64.92 90.85 63.43 91.33C61.93 91.82 60.77 92.98 59.38 94.11C57.98 95.24 56.62 97.12 55.06 98.1C53.49 99.08 51.69 100 50 100C48.31 100 46.51 99.08 44.94 98.1C43.38 97.12 42.02 95.24 40.62 94.11C39.23 92.98 38.07 91.82 36.57 91.33C35.08 90.85 33.45 91.1 31.66 91.19C29.87 91.29 27.66 92.01 25.82 91.88C23.98 91.76 21.97 91.44 20.61 90.45C19.25 89.46 18.32 87.65 17.64 85.94C16.95 84.23 16.96 81.91 16.49 80.17C16.02 78.44 15.77 76.82 14.84 75.54C13.92 74.27 12.45 73.53 10.95 72.55C9.44 71.57 7.23 70.85 5.82 69.67C4.4 68.49 2.97 67.05 2.45 65.45C1.93 63.85 2.24 61.85 2.69 60.06C3.14 58.27 4.51 56.39 5.15 54.71C5.8 53.04 6.54 51.57 6.54 50C6.54 48.43 5.8 46.96 5.15 45.29C4.51 43.61 3.14 41.73 2.69 39.94C2.24 38.15 1.93 36.15 2.45 34.55C2.97 32.95 4.4 31.51 5.82 30.33C7.23 29.15 9.44 28.43 10.95 27.45C12.45 26.47 13.92 25.73 14.84 24.46C15.77 23.18 16.02 21.56 16.49 19.83C16.96 18.09 16.95 15.77 17.64 14.06C18.32 12.35 19.25 10.54 20.61 9.55C21.97 8.56 23.98 8.24 25.82 8.12C27.66 7.99 29.87 8.71 31.66 8.81C33.45 8.9 35.08 9.15 36.57 8.67C38.07 8.18 39.23 7.02 40.62 5.89C42.02 4.76 43.38 2.88 44.94 1.9C46.51 0.92 48.31 0 50 0Z"/></symbol>
+    <symbol id="shape-cookie8" viewBox="0 0 100 100"><path d="M50 0C52.12 0 54.37 0.75 56.37 1.61C58.37 2.47 60.19 4.05 62.02 5.15C63.84 6.25 65.45 7.43 67.31 8.21C69.18 8.98 71.15 9.28 73.21 9.79C75.28 10.3 77.69 10.47 79.71 11.28C81.74 12.09 83.85 13.14 85.36 14.64C86.86 16.15 87.91 18.26 88.72 20.29C89.53 22.31 89.7 24.72 90.21 26.79C90.72 28.85 91.02 30.82 91.79 32.69C92.57 34.55 93.75 36.16 94.85 37.98C95.95 39.81 97.53 41.63 98.39 43.63C99.25 45.63 100 47.88 100 50C100 52.12 99.25 54.37 98.39 56.37C97.53 58.37 95.95 60.19 94.85 62.02C93.75 63.84 92.57 65.45 91.79 67.31C91.02 69.18 90.72 71.15 90.21 73.21C89.7 75.28 89.53 77.69 88.72 79.71C87.91 81.74 86.86 83.85 85.36 85.36C83.85 86.86 81.74 87.91 79.71 88.72C77.69 89.53 75.28 89.7 73.21 90.21C71.15 90.72 69.18 91.02 67.31 91.79C65.45 92.57 63.84 93.75 62.02 94.85C60.19 95.95 58.37 97.53 56.37 98.39C54.37 99.25 52.12 100 50 100C47.88 100 45.63 99.25 43.63 98.39C41.63 97.53 39.81 95.95 37.98 94.85C36.16 93.75 34.55 92.57 32.69 91.79C30.82 91.02 28.85 90.72 26.79 90.21C24.72 89.7 22.31 89.53 20.29 88.72C18.26 87.91 16.15 86.86 14.64 85.36C13.14 83.85 12.09 81.74 11.28 79.71C10.47 77.69 10.3 75.28 9.79 73.21C9.28 71.15 8.98 69.18 8.21 67.31C7.43 65.45 6.25 63.84 5.15 62.02C4.05 60.19 2.47 58.37 1.61 56.37C0.75 54.37 0 52.12 0 50C0 47.88 0.75 45.63 1.61 43.63C2.47 41.63 4.05 39.81 5.15 37.98C6.25 36.16 7.43 34.55 8.21 32.69C8.98 30.82 9.28 28.85 9.79 26.79C10.3 24.72 10.47 22.31 11.28 20.29C12.09 18.26 13.14 16.15 14.64 14.64C16.15 13.14 18.26 12.09 20.29 11.28C22.31 10.47 24.72 10.3 26.79 9.79C28.85 9.28 30.82 8.98 32.69 8.21C34.55 7.43 36.16 6.25 37.98 5.15C39.81 4.05 41.63 2.47 43.63 1.61C45.63 0.75 47.88 0 50 0Z"/></symbol>
+    <symbol id="shape-burst" viewBox="0 0 100 100"><path d="M50 0C51.44 0 52.97 1.18 54.31 2.15C55.64 3.12 56.74 5.08 58.01 5.84C59.29 6.61 60.46 6.87 61.94 6.74C63.42 6.6 65.26 5.32 66.88 5.02C68.51 4.72 70.4 4.33 71.69 4.95C72.99 5.57 73.86 7.3 74.64 8.76C75.42 10.21 75.57 12.45 76.38 13.69C77.19 14.93 78.14 15.68 79.53 16.2C80.92 16.72 83.13 16.36 84.73 16.8C86.32 17.24 88.2 17.7 89.09 18.83C89.99 19.95 90.02 21.88 90.1 23.53C90.17 25.18 89.33 27.26 89.52 28.73C89.72 30.2 90.24 31.29 91.27 32.36C92.3 33.43 94.45 34.07 95.69 35.15C96.94 36.24 98.43 37.47 98.75 38.87C99.07 40.27 98.26 42.03 97.61 43.55C96.96 45.07 95.3 46.58 94.83 47.99C94.37 49.4 94.37 50.6 94.83 52.01C95.3 53.42 96.96 54.93 97.61 56.45C98.26 57.97 99.07 59.73 98.75 61.13C98.43 62.53 96.94 63.76 95.69 64.85C94.45 65.93 92.3 66.57 91.27 67.64C90.24 68.71 89.72 69.8 89.52 71.27C89.33 72.74 90.17 74.82 90.1 76.47C90.02 78.12 89.99 80.05 89.09 81.17C88.2 82.3 86.32 82.76 84.73 83.2C83.13 83.64 80.92 83.28 79.53 83.8C78.14 84.32 77.19 85.07 76.38 86.31C75.57 87.55 75.42 89.79 74.64 91.24C73.86 92.7 72.99 94.43 71.69 95.05C70.4 95.67 68.51 95.28 66.88 94.98C65.26 94.68 63.42 93.4 61.94 93.26C60.46 93.13 59.29 93.39 58.01 94.16C56.74 94.92 55.64 96.88 54.31 97.85C52.97 98.82 51.44 100 50 100C48.56 100 47.03 98.82 45.69 97.85C44.36 96.88 43.26 94.92 41.99 94.16C40.71 93.39 39.54 93.13 38.06 93.26C36.58 93.4 34.74 94.68 33.12 94.98C31.49 95.28 29.6 95.67 28.31 95.05C27.01 94.43 26.14 92.7 25.36 91.24C24.58 89.79 24.43 87.55 23.62 86.31C22.81 85.07 21.86 84.32 20.47 83.8C19.08 83.28 16.87 83.64 15.27 83.2C13.68 82.76 11.8 82.3 10.91 81.17C10.01 80.05 9.98 78.12 9.9 76.47C9.83 74.82 10.67 72.74 10.48 71.27C10.28 69.8 9.76 68.71 8.73 67.64C7.7 66.57 5.55 65.93 4.31 64.85C3.06 63.76 1.57 62.53 1.25 61.13C0.93 59.73 1.74 57.97 2.39 56.45C3.04 54.93 4.7 53.42 5.17 52.01C5.63 50.6 5.63 49.4 5.17 47.99C4.7 46.58 3.04 45.07 2.39 43.55C1.74 42.03 0.93 40.27 1.25 38.87C1.57 37.47 3.06 36.24 4.31 35.15C5.55 34.07 7.7 33.43 8.73 32.36C9.76 31.29 10.28 30.2 10.48 28.73C10.67 27.26 9.83 25.18 9.9 23.53C9.98 21.88 10.01 19.95 10.91 18.83C11.8 17.7 13.68 17.24 15.27 16.8C16.87 16.36 19.08 16.72 20.47 16.2C21.86 15.68 22.81 14.93 23.62 13.69C24.43 12.45 24.58 10.21 25.36 8.76C26.14 7.3 27.01 5.57 28.31 4.95C29.6 4.33 31.49 4.72 33.12 5.02C34.74 5.32 36.58 6.6 38.06 6.74C39.54 6.87 40.71 6.61 41.99 5.84C43.26 5.08 44.36 3.12 45.69 2.15C47.03 1.18 48.56 0 50 0Z"/></symbol>
+    <symbol id="logo-mark" viewBox="0 0 100 100"><path d="M27.69 19.29A22.55 22.55 0 0 1 72.31 19.29A22.55 22.55 0 0 1 86.1 61.73A22.55 22.55 0 0 1 50 87.96A22.55 22.55 0 0 1 13.9 61.73A22.55 22.55 0 0 1 27.69 19.29Z"/><path class="logo-stamen" fill="none" stroke-width="3.4" stroke-linecap="round" d="M50 43.5L50 29M53.82 44.74L58.82 37.86M56.18 47.99L69.97 43.51M56.18 52.01L64.27 54.64M53.82 55.26L62.34 66.99M50 56.5L50 65M46.18 55.26L37.66 66.99M43.82 52.01L35.73 54.64M43.82 47.99L30.03 43.51M46.18 44.74L41.18 37.86"/><g class="logo-dot"><circle cx="50" cy="25.8" r="2.9"/><circle cx="73.02" cy="42.52" r="2.9"/><circle cx="64.22" cy="69.58" r="2.9"/><circle cx="35.78" cy="69.58" r="2.9"/><circle cx="26.98" cy="42.52" r="2.9"/><circle cx="50" cy="50" r="4.2"/></g></symbol>
+    <symbol id="i-edit-note" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3.5H6.5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2H11"/><path d="M8 8.5h6M8 12h5M8 15.5h2.5"/><path d="M18.4 12.6l2 2-5.6 5.6-2.7.7.7-2.7z"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12h15M13.5 6l6 6-6 6"/></g></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="currentColor"/><path d="M7.4 12.4l3.1 3.1 6.1-6.4" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7.5l8 5.5 8-5.5"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.75"/><path d="M12 7.25V12l3.25 2"/></g></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.25"/><path d="M15.25 15.25L20 20"/></g></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 20.5V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v15.5"/><path d="M14.5 9.5h4a1 1 0 0 1 1 1v10"/><path d="M3 20.5h18"/><path d="M8 8h3M8 11.5h3M8 15h3M17 13v.01M17 16.5v.01"/></g></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2"/><path d="M15.5 8.5V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7.5a2 2 0 0 0 2 2h2.5"/></g></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3.5H7.5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V8z"/><path d="M14 3.5V8h4.5"/><path d="M9 12.5h6M9 16h6"/></g></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="3.5" width="15" height="17" rx="2.5"/><path d="M8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></g></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6.5 19v-5M12 19V7.5M17.5 19v-9"/></g></symbol>
+    <symbol id="i-sync" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 10.5A7.75 7.75 0 0 0 6 6.6L4.5 8.2"/><path d="M4.5 4.5v3.7h3.7"/><path d="M4.5 13.5A7.75 7.75 0 0 0 18 17.4l1.5-1.6"/><path d="M19.5 19.5v-3.7h-3.7"/></g></symbol>
+    <symbol id="i-reply" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6.5L4 12l5.5 5.5"/><path d="M4.5 12H13a6.5 6.5 0 0 1 6.5 6.5v1"/></g></symbol>
+    <symbol id="i-work" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7"/><path d="M3 12.5h18M12 11v3"/></g></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="4" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.8"/></g></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.6l7.6 3v5.7c0 4.7-3.2 8.6-7.6 10-4.4-1.4-7.6-5.3-7.6-10V5.6z" fill="currentColor"/><path d="M8.6 12.1l2.4 2.4 4.5-4.8" fill="none" stroke="#fff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-coins" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="10" cy="6.5" rx="6" ry="2.5"/><path d="M4 6.5v4c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5v-4"/><path d="M4 10.5v4c0 1.4 2.7 2.5 6 2.5"/><path d="M4 14.5v3c0 1.4 2.7 2.5 6 2.5"/><circle cx="17" cy="16.5" r="4"/></g></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="8" width="17" height="4" rx="1.2"/><path d="M5 12v7a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-7M12 8v12.5"/><path d="M12 8C10.5 4.5 6.5 4 6.5 6.4S10 8 12 8zM12 8c1.5-3.5 5.5-4 5.5-1.6S14 8 12 8z"/></g></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.6l2.6 5.2 5.8.9-4.2 4.1 1 5.7L12 16.8l-5.2 2.7 1-5.7-4.2-4.1 5.8-.9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-group" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="3.2"/><path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5"/><circle cx="17" cy="9.5" r="2.5"/><path d="M16.5 14.2c2.3.2 4 1.7 4.5 4.3"/></g></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.5" fill="currentColor"/><path d="M9.5 9.4a2.6 2.6 0 0 1 5 .9c0 1.8-2.5 2.2-2.5 3.8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="17.3" r="1.25" fill="#fff"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M6.5 9.5l5.5 5.5 5.5-5.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M9 3.5l1 4.5M17.5 5l-3 3.6M20.5 13l-4.6-.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-block" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M6 18L18 6"/></g></symbol>
+    <symbol id="wave" viewBox="0 0 64 16"><path d="M2 8c7.5-8 12.5-8 20 0s12.5 8 20 0 12.5-8 20 0" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <!-- ========== Header ========== -->
+  <header class="header" data-header>
+    <div class="header__inner container container--wide">
+      <a class="logo" href="#top" aria-label="梅岩 営業文章AI作成ツール トップへ">
+        <svg class="logo__mark" aria-hidden="true"><use href="#logo-mark"/></svg>
+        <span class="logo__name">梅岩</span>
+        <span class="logo__tagline">営業文章AI作成ツール</span>
+      </a>
+      <nav class="header__nav" aria-label="ページ内のご案内">
+        <ul class="header__nav-list">
+          <li><a href="#how">使い方</a></li>
+          <li><a href="#features">できること</a></li>
+          <li><a href="#pricing">料金</a></li>
+          <li><a href="#faq">よくある質問</a></li>
+        </ul>
+      </nav>
+      <div class="header__actions">
+        <a class="btn btn--text header__login" href="https://baigan.third-hero.co.jp/app/login">ログイン</a>
+        <a class="btn btn--filled btn--md header__cta" href="https://baigan.third-hero.co.jp/app/signup">無料で始める</a>
+        <button class="icon-btn header__menu" type="button" aria-label="メニューを開く" aria-controls="drawer" aria-haspopup="dialog" data-drawer-open>
+          <svg aria-hidden="true"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile navigation drawer (native <dialog>: focus trap and Esc to close) -->
+  <dialog class="drawer" id="drawer" aria-label="メニュー" data-drawer>
+    <div class="drawer__panel">
+      <div class="drawer__head">
+        <span class="logo logo--sm" aria-hidden="true">
+          <svg class="logo__mark"><use href="#logo-mark"/></svg>
+          <span class="logo__name">梅岩</span>
+        </span>
+        <button class="icon-btn" type="button" aria-label="メニューを閉じる" data-drawer-close>
+          <svg aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+      <nav aria-label="メニュー">
+        <ul class="drawer__list">
+          <li><a href="#how" data-drawer-link>使い方</a></li>
+          <li><a href="#features" data-drawer-link>できること</a></li>
+          <li><a href="#pricing" data-drawer-link>料金</a></li>
+          <li><a href="#faq" data-drawer-link>よくある質問</a></li>
+          <li><a href="https://baigan.third-hero.co.jp/guide/">マニュアル</a></li>
+        </ul>
+      </nav>
+      <div class="drawer__actions">
+        <a class="btn btn--filled btn--lg btn--block" href="https://baigan.third-hero.co.jp/app/signup">無料で始める<svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--outlined btn--lg btn--block" href="https://baigan.third-hero.co.jp/app/login">ログイン</a>
+        <p class="drawer__note">無料のプランは毎月5社まで。カード登録は不要です。</p>
+      </div>
+    </div>
+  </dialog>
+
+  <main id="main">
+    <!-- ========== 1. First view ========== -->
+    <section class="hero" id="top" aria-labelledby="hero-title" data-hero>
+      <div class="container container--wide hero__grid">
+        <div class="hero__copy">
+          <p class="chip chip--eyebrow chip--lg">
+            <svg class="chip__icon" aria-hidden="true"><use href="#i-edit-note"/></svg>
+            フォーム営業・メール営業の下書きAI
+          </p>
+          <h1 class="hero__title" id="hero-title">
+            <span class="hero__line"><span class="phrase">テンプレの</span><span class="phrase">一斉送信から、</span></span>
+            <span class="hero__line hero__line--accent"><span class="hero__highlight">1社ずつの提案</span>へ。</span>
+          </h1>
+          <p class="hero__lead">
+            <span class="phrase">営業したい会社のURLを入れるだけ。</span><br>
+            <span class="phrase">AIが相手を調べ、</span><span class="phrase">課題に合わせた文面の下書きを作ります。</span>
+          </p>
+          <div class="btn-group hero__actions">
+            <a class="btn btn--filled btn--xl" href="https://baigan.third-hero.co.jp/app/signup">無料で始める<svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--outlined btn--xl" href="#how">使い方を見る<svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+          <ul class="checks hero__checks">
+            <li><svg aria-hidden="true"><use href="#i-check-circle"/></svg>毎月5社まで無料</li>
+            <li><svg aria-hidden="true"><use href="#i-check-circle"/></svg>カード登録不要</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__blobs" aria-hidden="true">
+            <svg class="blob blob--ume"><use href="#shape-ume"/></svg>
+            <svg class="blob blob--cloud"><use href="#shape-flower6"/></svg>
+            <span class="blob blob--pebble"></span>
+            <span class="blob blob--pill"></span>
+          </div>
+
+          <!-- Interactive product sample: plays once when it comes into view; 調べる replays it -->
+          <figure class="demo" data-demo data-state="done" aria-label="梅岩の画面の見本">
+            <div class="demo__search">
+              <div class="demo__field" aria-label="営業先のURL（見本）">
+                <span class="demo__url" data-demo-url>https://example-bussan.co.jp</span><span class="demo__caret" aria-hidden="true"></span>
+              </div>
+              <button class="btn btn--filled btn--md demo__run" type="button" data-demo-run>調べる</button>
+            </div>
+            <div class="wavy" role="progressbar" aria-label="調べている進み具合" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100" data-demo-progress>
+              <svg class="wavy__track" viewBox="0 0 480 16" preserveAspectRatio="none" aria-hidden="true"><path d="M-40 8q10-7 20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0"/></svg>
+              <svg class="wavy__active" viewBox="0 0 480 16" preserveAspectRatio="none" aria-hidden="true"><path d="M-40 8q10-7 20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0"/></svg>
+            </div>
+            <p class="demo__status" role="status" data-demo-status>調べ終わりました</p>
+
+            <div class="demo__result">
+              <div class="demo__head">
+                <p class="demo__company">株式会社エグザンプル物産</p>
+                <span class="chip chip--success chip--sm demo__done"><svg class="chip__icon" aria-hidden="true"><use href="#i-check-circle"/></svg>下書きができました</span>
+              </div>
+              <div class="segmented" role="tablist" aria-label="下書きの形" data-tabs>
+                <button class="segmented__btn" type="button" role="tab" id="tab-form" aria-selected="true" aria-controls="panel-form">フォーム用</button>
+                <button class="segmented__btn" type="button" role="tab" id="tab-mail" aria-selected="false" aria-controls="panel-mail" tabindex="-1">メール用</button>
+                <button class="segmented__btn" type="button" role="tab" id="tab-call" aria-selected="false" aria-controls="panel-call" tabindex="-1">電話の台本</button>
+              </div>
+              <div class="demo__panels">
+                <div class="demo__skeleton" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+                <div class="demo__panel" role="tabpanel" id="panel-form" aria-labelledby="tab-form" tabindex="0">
+                  <p>株式会社エグザンプル物産 ご担当者さま</p>
+                  <p>貴社のお知らせで、来春に関西で新しい物流拠点を開かれると拝見しました。立ち上げの時期は、新しく入る方の教育が重なりやすいものです。弊社は、現場の作業を短い動画のマニュアルにまとめるお手伝いをしています。</p>
+                </div>
+                <div class="demo__panel" role="tabpanel" id="panel-mail" aria-labelledby="tab-mail" tabindex="0" hidden>
+                  <p class="demo__subject">件名：関西の新しい拠点の、立ち上げ時の教育について</p>
+                  <p>株式会社エグザンプル物産 ご担当者さま</p>
+                  <p>株式会社ミホンの佐藤です。来春の関西の新拠点のお知らせを拝見し、ご連絡しました。</p>
+                </div>
+                <div class="demo__panel" role="tabpanel" id="panel-call" aria-labelledby="tab-call" tabindex="0" hidden>
+                  <p>「お世話になっております。株式会社ミホンの佐藤と申します。貴社の関西の新しい拠点のお知らせを拝見して、お電話しました。立ち上げのときの、新しい方の教育について、2分ほどお話ししてもよろしいでしょうか。」</p>
+                </div>
+              </div>
+              <p class="demo__issue">
+                <span class="chip chip--soft chip--sm"><svg class="chip__icon" aria-hidden="true"><use href="#i-list"/></svg>推定した課題</span>
+                <span class="demo__issue-text">新しい拠点の立ち上げ時の教育</span>
+              </p>
+            </div>
+            <figcaption class="demo__caption">見本です。会社名・URL・文面は架空のものです。</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="container container--wide">
+        <ul class="assurance" aria-label="梅岩の約束">
+          <li class="assurance__item"><svg aria-hidden="true"><use href="#i-check-circle"/></svg>勝手に送らない</li>
+          <li class="assurance__item"><svg aria-hidden="true"><use href="#i-check-circle"/></svg>個人は調べない</li>
+          <li class="assurance__item"><svg aria-hidden="true"><use href="#i-check-circle"/></svg>データを混ぜない</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== 2. Problems ========== -->
+    <section class="section problems" id="problems" aria-labelledby="problems-title">
+      <div class="container">
+        <div class="problems__panel reveal">
+          <h2 class="section-title section-title--center" id="problems-title"><span class="phrase">フォーム営業、</span><span class="phrase">こんなことで</span><span class="phrase">止まっていませんか。</span></h2>
+          <ul class="problems__list">
+            <li class="card problem">
+              <span class="shape-icon shape-icon--lg" aria-hidden="true"><svg class="shape-icon__bg"><use href="#shape-cookie"/></svg><svg class="shape-icon__glyph"><use href="#i-mail"/></svg></span>
+              <div>
+                <h3 class="problem__title">返事が来ない</h3>
+                <p class="problem__text">同じ文面を何百社に送っても、返事が来ない。</p>
+              </div>
+            </li>
+            <li class="card problem">
+              <span class="shape-icon shape-icon--lg" aria-hidden="true"><svg class="shape-icon__bg"><use href="#shape-flower6"/></svg><svg class="shape-icon__glyph"><use href="#i-clock"/></svg></span>
+              <div>
+                <h3 class="problem__title">調べる時間がない</h3>
+                <p class="problem__text">1社ずつ調べて書く時間が、どうしても取れない。</p>
+              </div>
+            </li>
+            <li class="card problem">
+              <span class="shape-icon shape-icon--lg" aria-hidden="true"><svg class="shape-icon__bg"><use href="#shape-clover"/></svg><svg class="shape-icon__glyph"><use href="#i-search"/></svg></span>
+              <div>
+                <h3 class="problem__title">問い合わせ先が見つからない</h3>
+                <p class="problem__text">問い合わせ先を探すだけで、半日が終わる。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 3. Before / After + three strengths ========== -->
+    <section class="section benefits" id="benefits" aria-labelledby="benefits-title">
+      <div class="container">
+        <h2 class="section-title section-title--center reveal" id="benefits-title"><span class="phrase">読まれる営業は、</span><span class="phrase">相手の課題から書き出す。</span></h2>
+
+        <div class="compare reveal">
+          <article class="compare__card compare__card--before">
+            <h3 class="compare__label">テンプレの一斉送信</h3>
+            <p class="compare__text">突然のご連絡、失礼いたします。弊社は業務の効率化を支えるサービスを提供しております。貴社のさらなるご発展のお役に立てれば幸いです。ぜひ一度、お打ち合わせの機会を…</p>
+            <p class="compare__foot"><svg aria-hidden="true"><use href="#i-block"/></svg>どの会社にも、同じ文面</p>
+          </article>
+          <span class="compare__arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
+          <article class="compare__card compare__card--after">
+            <svg class="spark compare__spark" aria-hidden="true"><use href="#i-spark"/></svg>
+            <h3 class="compare__label">梅岩の下書き</h3>
+            <p class="compare__text">貴社のお知らせで、来春に関西の新しい物流拠点を開かれると拝見しました。<mark class="mark mark--issue">立ち上げの時期は、新しく入る方の教育が重なりやすいものです。</mark><mark class="mark mark--why">弊社は物流の現場に絞って、作業を短い動画のマニュアルにまとめてきました。</mark></p>
+            <p class="compare__legend">
+              <span class="chip chip--sm chip--issue">相手の課題</span>
+              <span class="chip chip--sm chip--why">なぜ、あなたに</span>
+            </p>
+          </article>
+        </div>
+        <p class="note note--center reveal">見本です。会社名・文面は架空のものです。</p>
+
+        <ol class="strengths">
+          <li class="card strength reveal">
+            <span class="strength__num" aria-hidden="true">01</span>
+            <h3 class="strength__title"><span class="phrase">返信率、</span><span class="phrase">倍を目指す</span></h3>
+            <p class="strength__text">相手の課題から書き出す文面だから、読まれて、返事が来る。送った・返事・商談・受注まで記録して、毎月の数字で確かめられます。</p>
+            <div class="strength__art" aria-hidden="true">
+              <svg class="spark" ><use href="#i-spark"/></svg>
+              <svg class="art art--rise" viewBox="0 0 220 150">
+                <use href="#shape-flower6" x="20" y="8" width="180" height="140" class="art__blob"/>
+                <path class="art__line" d="M58 108l34-30 22 18 44-44"/>
+                <path class="art__line" d="M136 52h22v22"/>
+              </svg>
+            </div>
+          </li>
+          <li class="card strength reveal">
+            <span class="strength__num" aria-hidden="true">02</span>
+            <h3 class="strength__title"><span class="phrase">テンプレ送信から</span><span class="phrase">卒業する</span></h3>
+            <p class="strength__text">同じ文面の一斉送信をやめる。営業先のサイトと最近の動きをAIが調べ、1社ごとに違う提案の文面と、問い合わせ先を用意します。</p>
+            <div class="strength__art" aria-hidden="true">
+              <svg class="spark"><use href="#i-spark"/></svg>
+              <svg class="art art--docs" viewBox="0 0 220 150">
+                <rect class="art__paper art__paper--3" x="22" y="26" width="64" height="84" rx="8"/>
+                <rect class="art__paper art__paper--2" x="30" y="34" width="64" height="84" rx="8"/>
+                <rect class="art__paper" x="38" y="42" width="64" height="84" rx="8"/>
+                <path class="art__rule" d="M50 66h40M50 80h40M50 94h40M50 108h26"/>
+                <path class="art__arrow" d="M112 84h22M126 75l9 9-9 9"/>
+                <path class="art__doc" d="M150 30h34l16 16v74a8 8 0 0 1-8 8h-42a8 8 0 0 1-8-8V38a8 8 0 0 1 8-8z"/>
+                <path class="art__doc-fold" d="M184 30v16h16"/>
+                <path class="art__doc-rule" d="M156 64h32M156 78h32M156 92h32M156 106h20"/>
+              </svg>
+            </div>
+          </li>
+          <li class="card strength reveal">
+            <span class="strength__num" aria-hidden="true">03</span>
+            <h3 class="strength__title"><span class="phrase">「なぜ、あなたに」を</span><span class="phrase">AIが伝える</span></h3>
+            <p class="strength__text">見てほしいページと相手のサイトをAIが読み比べ、その会社に合う理由を言葉にして、文面に入れます。</p>
+            <div class="strength__art" aria-hidden="true">
+              <svg class="spark"><use href="#i-spark"/></svg>
+              <svg class="art art--venn" viewBox="0 0 220 150">
+                <defs><clipPath id="venn-clip"><circle cx="82" cy="78" r="56"/></clipPath></defs>
+                <circle class="art__circle-a" cx="82" cy="78" r="56"/>
+                <circle class="art__circle-b" cx="138" cy="78" r="56"/>
+                <circle class="art__circle-ab" cx="138" cy="78" r="56" clip-path="url(#venn-clip)"/>
+              </svg>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== 4. How it works ========== -->
+    <section class="section how" id="how" aria-labelledby="how-title">
+      <div class="how__deco" aria-hidden="true">
+        <svg class="how__deco-ume how__deco-ume--l"><use href="#shape-ume"/></svg>
+        <svg class="how__deco-ume how__deco-ume--r"><use href="#shape-ume"/></svg>
+      </div>
+      <div class="container">
+        <h2 class="section-title section-title--center reveal" id="how-title"><span class="phrase">URLを入れて、</span><span class="phrase">確かめて、</span><span class="phrase">送る。</span></h2>
+        <ol class="steps">
+          <li class="step reveal">
+            <h3 class="step__title"><span class="step__num" aria-hidden="true">1</span>自社のことを登録する</h3>
+            <div class="step__thumb card" aria-hidden="true">
+              <span class="step__tile"><svg><use href="#i-building"/></svg></span>
+              <span class="skeleton-lines"><span></span><span></span><span></span></span>
+            </div>
+            <p class="step__text">会社の情報・強み・署名や挨拶の型と、相手に見てほしいページ（サービスの紹介・資料・相談の申し込みなど）を、最初に1回だけ登録します。</p>
+            <span class="step__connector" aria-hidden="true"><svg viewBox="0 0 64 16"><use href="#wave"/></svg></span>
+          </li>
+          <li class="step reveal">
+            <h3 class="step__title"><span class="step__num" aria-hidden="true">2</span>営業先のURLを入れる</h3>
+            <div class="step__thumb card step__thumb--url" aria-hidden="true">
+              <span class="mini-field">https://example-bussan.co.jp</span>
+              <span class="mini-wave"><svg viewBox="0 0 240 12" preserveAspectRatio="none"><path d="M0 6q7.5-6 15 0t15 0t15 0t15 0t15 0t15 0t15 0t15 0t15 0t15 0t15 0t15 0t15 0t15 0t15 0t15 0"/></svg></span>
+            </div>
+            <p class="step__text">AIが相手のサイトと最近の動きを調べ、課題を推定。見てほしいページの中から合うものを選び、文面を書きます。調べている途中も画面で見られます。</p>
+            <span class="step__connector" aria-hidden="true"><svg viewBox="0 0 64 16"><use href="#wave"/></svg></span>
+          </li>
+          <li class="step reveal">
+            <h3 class="step__title"><span class="step__num" aria-hidden="true">3</span>確かめて、自分で送る</h3>
+            <div class="step__thumb card step__thumb--copy" aria-hidden="true">
+              <span class="skeleton-lines"><span></span><span></span><span></span></span>
+              <span class="mini-btn"><svg><use href="#i-copy"/></svg>コピー</span>
+            </div>
+            <p class="step__text">フォーム用・メール用・電話の台本をコピーして、ご自身で送ります。送った・返事あり・商談・受注を記録すると、毎月の数字になります。</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ========== 5. Features ========== -->
+    <section class="section features" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="chip chip--eyebrow"><svg class="chip__icon" aria-hidden="true"><use href="#i-grid"/></svg>できること</p>
+          <h2 class="section-title section-title--xl" id="features-title"><span class="phrase">調べる・書く・記録するまで、</span><span class="phrase">ひとつの画面で。</span></h2>
+        </div>
+        <ul class="bento">
+          <li class="card feature bento__a reveal">
+            <span class="shape-icon" aria-hidden="true"><svg class="shape-icon__bg"><use href="#shape-cookie"/></svg><svg class="shape-icon__glyph"><use href="#i-search"/></svg></span>
+            <div class="feature__body">
+              <h3 class="feature__title">問い合わせ先を探す</h3>
+              <p class="feature__text">会社として公開している問い合わせフォーム・代表のメールアドレス・代表電話を探します。</p>
+            </div>
+          </li>
+          <li class="card feature bento__b reveal">
+            <span class="shape-icon shape-icon--arch" aria-hidden="true"><svg class="shape-icon__glyph"><use href="#i-doc"/></svg></span>
+            <div class="feature__body">
+              <h3 class="feature__title">3つの形の下書き</h3>
+              <p class="feature__tags" aria-label="下書きの形">
+                <span class="tag tag--active">フォーム用</span><span class="tag">メール用</span><span class="tag">電話の台本</span>
+              </p>
+              <p class="feature__text">フォーム用・メール用と、電話番号があれば話す台本も。字数の上限とNGワードは知らせます。</p>
+            </div>
+          </li>
+          <li class="card feature bento__c reveal">
+            <span class="shape-icon" aria-hidden="true"><svg class="shape-icon__bg"><use href="#shape-clover"/></svg><svg class="shape-icon__glyph"><use href="#i-chart"/></svg></span>
+            <div class="feature__body">
+              <h3 class="feature__title">調査のまとめ</h3>
+              <p class="feature__text">調べた内容と推定した課題をまとめて残すので、商談の準備にもそのまま使えます。</p>
+            </div>
+          </li>
+          <li class="card feature bento__d reveal">
+            <span class="shape-icon" aria-hidden="true"><svg class="shape-icon__bg"><use href="#shape-burst"/></svg><svg class="shape-icon__glyph"><use href="#i-sync"/></svg></span>
+            <div class="feature__body">
+              <h3 class="feature__title">結果の記録と月次レポート</h3>
+              <ol class="flow" aria-label="記録する進み具合">
+                <li>送った</li><li>返事</li><li>商談</li><li>受注</li>
+              </ol>
+              <p class="feature__text">進み具合を記録して、毎月の数字に。返事につながった提案や件名も分かります（チーム）。</p>
+            </div>
+          </li>
+          <li class="card feature bento__e reveal">
+            <span class="shape-icon shape-icon--pill" aria-hidden="true"><svg class="shape-icon__glyph"><use href="#i-mail"/></svg></span>
+            <div class="feature__body">
+              <h3 class="feature__title">自社の型で組み立てる</h3>
+              <p class="feature__text">宛名・挨拶・結び・署名・件名の型・配信停止の一文まで、登録した型どおりに整えます。</p>
+            </div>
+          </li>
+          <li class="card feature bento__f reveal">
+            <span class="shape-icon shape-icon--wide" aria-hidden="true"><svg class="shape-icon__bg"><use href="#shape-bun"/></svg><svg class="shape-icon__glyph"><use href="#i-reply"/></svg></span>
+            <div class="feature__body">
+              <h3 class="feature__title">届いた営業への返信にも</h3>
+              <p class="feature__text">届いた営業の送り主のサイトと文面を入れると、相手に合わせた「逆営業」の返信の下書きを作ります。<span class="feature__sub">（メールを転送するだけで取り込む専用のアドレスは準備中）</span></p>
+            </div>
+          </li>
+          <li class="card feature bento__g reveal">
+            <span class="shape-icon shape-icon--circle" aria-hidden="true"><svg class="shape-icon__glyph"><use href="#i-work"/></svg></span>
+            <div class="feature__body">
+              <h3 class="feature__title">仕事の募集への提案文も</h3>
+              <p class="feature__text">仕事の募集に応募するときの提案文も、同じ画面で下書きできます。</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== 6. Safety ========== -->
+    <section class="section safety" id="safety" aria-labelledby="safety-title">
+      <svg class="safety__deco" aria-hidden="true"><use href="#shape-ume"/></svg>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="chip chip--eyebrow chip--safe"><svg class="chip__icon" aria-hidden="true"><use href="#i-shield"/></svg>守っていること</p>
+          <h2 class="section-title section-title--serif" id="safety-title"><span class="phrase">先も立ち、</span><span class="phrase">我も立つ営業のために。</span></h2>
+        </div>
+        <ul class="safety__grid">
+          <li class="card safe reveal">
+            <span class="shape-icon shape-icon--safe" aria-hidden="true"><svg class="shape-icon__bg"><use href="#shape-cookie8"/></svg><svg class="shape-icon__glyph"><use href="#i-shield"/></svg></span>
+            <div>
+              <h3 class="safe__title">勝手に送らない</h3>
+              <p class="safe__text">梅岩が作るのは下書きです。フォームへの入力やメールの送信はしません。送るかどうかは、あなたが決めます。</p>
+            </div>
+          </li>
+          <li class="card safe reveal">
+            <span class="shape-icon shape-icon--safe" aria-hidden="true"><svg class="shape-icon__bg"><use href="#shape-cookie8"/></svg><svg class="shape-icon__glyph"><use href="#i-shield"/></svg></span>
+            <div>
+              <h3 class="safe__title">「営業お断り」をお知らせ</h3>
+              <p class="safe__text">サイトやフォームに営業お断りと書いてある会社は、その記載と場所を下書きの注意でお知らせします。送らない相手のドメインや、送り直すまでの日数も決められます。</p>
+            </div>
+          </li>
+          <li class="card safe reveal">
+            <span class="shape-icon shape-icon--safe" aria-hidden="true"><svg class="shape-icon__bg"><use href="#shape-cookie8"/></svg><svg class="shape-icon__glyph"><use href="#i-shield"/></svg></span>
+            <div>
+              <h3 class="safe__title">担当者個人は調べない</h3>
+              <p class="safe__text">調べるのは会社として公開している情報だけ。個人の連絡先や経歴は調べません。</p>
+            </div>
+          </li>
+          <li class="card safe reveal">
+            <span class="shape-icon shape-icon--safe" aria-hidden="true"><svg class="shape-icon__bg"><use href="#shape-cookie8"/></svg><svg class="shape-icon__glyph"><use href="#i-shield"/></svg></span>
+            <div>
+              <h3 class="safe__title">ほかの会社のデータを混ぜない</h3>
+              <p class="safe__text">データは組織ごとに分けて扱い、ある会社のデータを、ほかの会社の調査や文面に使いません。</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========== 7. Pricing ========== -->
+    <section class="section pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="chip chip--eyebrow"><svg class="chip__icon" aria-hidden="true"><use href="#i-coins"/></svg>料金</p>
+          <h2 class="section-title" id="pricing-title"><span class="phrase">まずは無料で、</span><span class="phrase">チケット5枚から。</span></h2>
+          <p class="section-lead">1枚のチケットで、1社を調べて下書きまで作れます。有料のプランも、まずは無料で始めて、あとから切り替えられます。</p>
+        </div>
+
+        <ul class="plans">
+          <li class="plan reveal">
+            <div class="plan__head">
+              <span class="shape-icon shape-icon--sm" aria-hidden="true"><svg class="shape-icon__bg"><use href="#shape-cookie"/></svg><svg class="shape-icon__glyph"><use href="#i-gift"/></svg></span>
+              <h3 class="plan__name">無料</h3>
+            </div>
+            <p class="plan__price"><span class="plan__amount">0</span><span class="plan__yen">円</span></p>
+            <p class="plan__tax">まず試したい方に</p>
+            <p class="plan__summary">チケット 5枚/月</p>
+            <ul class="plan__list">
+              <li>URLを入れるだけで、調査・問い合わせ先・文面の下書き</li>
+              <li>結果の記録</li>
+              <li>クレジットカードの登録は要りません</li>
+            </ul>
+            <a class="btn btn--outlined btn--lg btn--block plan__btn" href="https://baigan.third-hero.co.jp/app/signup">無料で始める</a>
+          </li>
+          <li class="plan plan--featured reveal">
+            <span class="plan__badge">おすすめ</span>
+            <div class="plan__head">
+              <span class="shape-icon shape-icon--sm" aria-hidden="true"><svg class="shape-icon__bg"><use href="#shape-cookie"/></svg><svg class="shape-icon__glyph"><use href="#i-star"/></svg></span>
+              <h3 class="plan__name">スタンダード</h3>
+            </div>
+            <p class="plan__price"><span class="plan__amount">4,980</span><span class="plan__yen">円</span><span class="plan__per">/月（税別）</span></p>
+            <p class="plan__tax">税込 5,478円</p>
+            <p class="plan__summary">チケット 30枚/月・3人まで</p>
+            <ul class="plan__list">
+              <li>無料のプランのすべて</li>
+              <li>下書きの作り直し・メモ・備考で文面を詰める</li>
+              <li>課題を選んでから下書きを作る</li>
+            </ul>
+            <a class="btn btn--filled btn--lg btn--block plan__btn" href="https://baigan.third-hero.co.jp/app/signup">無料で始める</a>
+          </li>
+          <li class="plan reveal">
+            <div class="plan__head">
+              <span class="shape-icon shape-icon--sm" aria-hidden="true"><svg class="shape-icon__bg"><use href="#shape-cookie"/></svg><svg class="shape-icon__glyph"><use href="#i-group"/></svg></span>
+              <h3 class="plan__name">チーム</h3>
+            </div>
+            <p class="plan__price"><span class="plan__amount">14,800</span><span class="plan__yen">円</span><span class="plan__per">/月（税別）</span></p>
+            <p class="plan__tax">税込 16,280円</p>
+            <p class="plan__summary">チケット 150枚/月・10人まで</p>
+            <ul class="plan__list">
+              <li>スタンダードのすべて</li>
+              <li>月次レポート・送り主の台帳</li>
+              <li>CSVで営業先をまとめて追加</li>
+            </ul>
+            <a class="btn btn--tonal btn--lg btn--block plan__btn" href="https://baigan.third-hero.co.jp/app/signup">無料で始める</a>
+          </li>
+        </ul>
+
+        <div class="enterprise reveal">
+          <div>
+            <p class="enterprise__title">エンタープライズは個別にお見積もり</p>
+            <p class="enterprise__text">月150枚を超えるチケット・11人以上の担当者・請求書でのお支払いに</p>
+          </div>
+          <a class="btn btn--outlined btn--lg" href="https://baigan.third-hero.co.jp/contact/?topic=enterprise">相談する</a>
+        </div>
+
+        <ul class="pricing__notes">
+          <li>有料のプランで使わなかったチケットは、翌月に限って持ち越せます（上限はプランの枚数。無料のプランは持ち越しません）。</li>
+          <li>お支払いはクレジットカード（Stripe）で、お支払いのたびに請求書と領収書（PDF）をメールでお送りします。</li>
+          <li>解約は設定の「お支払いの管理」からいつでも、支払い済みの期間の終わりに効力を生じます。</li>
+        </ul>
+        <p class="pricing__more"><a class="link" href="https://baigan.third-hero.co.jp/pricing/#compare">プランごとの機能をくわしく比べる<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+      </div>
+    </section>
+
+    <!-- ========== 8. FAQ ========== -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container container--narrow">
+        <div class="section-head reveal">
+          <h2 class="chip chip--eyebrow chip--faq" id="faq-title"><svg class="chip__icon" aria-hidden="true"><use href="#i-help"/></svg>よくある質問</h2>
+        </div>
+        <div class="faq__list">
+          <details class="faq-item reveal" name="faq" open>
+            <summary class="faq-item__q"><span class="faq-item__mark" aria-hidden="true">Q</span><span class="faq-item__text">入力した情報や転送したメールが、AIの学習に使われることはありますか？</span><svg class="faq-item__chevron" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <div class="faq-item__a">
+              <p>使われません。梅岩はAnthropic社の商用APIを使っており、同社の商用の規約では、APIでやりとりした内容はAIの学習に使われません（2026年12月時点）。当社も、お客さまのデータを学習に使いません（利用規約 第18条）。</p>
+              <p>APIでやりとりした内容は、Anthropic社で30日以内に削除されます。ただし、利用ポリシーへの違反が疑われる内容は、最長2年保管されることがあります。</p>
+            </div>
+          </details>
+          <details class="faq-item reveal" name="faq">
+            <summary class="faq-item__q"><span class="faq-item__mark" aria-hidden="true">Q</span><span class="faq-item__text">ChatGPTなどの生成AIで営業文章を作るのと、何が違いますか？</span><svg class="faq-item__chevron" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <div class="faq-item__a">
+              <p>梅岩は、営業の文章のために作っています。URLから相手のサイトと最近の動きを調べてから書き、会社として公開している問い合わせ先（フォーム・メール・電話）も探します。</p>
+              <p>自社の情報と、宛名・結び・署名・件名の型は、最初に1回登録すれば毎回そのとおりに整えます。「営業お断り」の記載のお知らせ、送らない相手や送り直すまでの日数の設定、返事・商談・受注の記録までできます。決まった例文を埋めるのではなく、1社ごとの課題から下書きを作ります。</p>
+            </div>
+          </details>
+          <details class="faq-item reveal" name="faq">
+            <summary class="faq-item__q"><span class="faq-item__mark" aria-hidden="true">Q</span><span class="faq-item__text">どのAIを使っていますか？</span><svg class="faq-item__chevron" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <div class="faq-item__a">
+              <p>Anthropic社のClaude（いまはClaude Opus 5.5）を使っています。混み合っているときは、ほかのClaudeのモデルを使うことがあります。Anthropic社のAPIに直接つないでおり、AIの処理はアメリカで行われます。</p>
+            </div>
+          </details>
+          <details class="faq-item reveal" name="faq">
+            <summary class="faq-item__q"><span class="faq-item__mark" aria-hidden="true">Q</span><span class="faq-item__text">文面は自動で送られますか？ 大量送信のツールではありませんか？</span><svg class="faq-item__chevron" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <div class="faq-item__a">
+              <p>送られません。梅岩が作るのは下書きだけで、フォームへの入力・メールの送信・電話はしません。1社を調べて下書きを作るたびに、チケットを1枚使います。</p>
+            </div>
+          </details>
+          <details class="faq-item reveal" name="faq">
+            <summary class="faq-item__q"><span class="faq-item__mark" aria-hidden="true">Q</span><span class="faq-item__text">「営業お断り」と書いてある会社はどうなりますか？</span><svg class="faq-item__chevron" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <div class="faq-item__a">
+              <p>下書きは作りますが、その記載と場所を、下書きの注意と調査のまとめでお知らせします。送るかどうかはご自身で決めてください。営業をお断りしている会社には、送らないでください。なお、すべての記載を見つけられるとは限りません。</p>
+            </div>
+          </details>
+          <details class="faq-item reveal" name="faq">
+            <summary class="faq-item__q"><span class="faq-item__mark" aria-hidden="true">Q</span><span class="faq-item__text">相手の担当者個人のことも調べますか？</span><svg class="faq-item__chevron" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <div class="faq-item__a">
+              <p>調べません。調べるのは会社として公開している情報だけで、個人の名前・経歴・SNSは調べません。問い合わせ先も、会社のフォーム・代表のメールアドレス・代表電話に限り、個人の連絡先しか見つからないときは空欄にします。</p>
+            </div>
+          </details>
+          <details class="faq-item reveal" name="faq">
+            <summary class="faq-item__q"><span class="faq-item__mark" aria-hidden="true">Q</span><span class="faq-item__text">無料で使えますか？</span><svg class="faq-item__chevron" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <div class="faq-item__a">
+              <p>使えます。無料のプランは毎月5枚のチケット（1枚で1社を調べ、下書きまで）で、クレジットカードの登録は要りません。下書きの作り直し・メモ・備考や、課題を選んでから下書きを作る機能は、有料のプランでお使いいただけます。</p>
+            </div>
+          </details>
+          <details class="faq-item reveal" name="faq">
+            <summary class="faq-item__q"><span class="faq-item__mark" aria-hidden="true">Q</span><span class="faq-item__text">「梅岩」という名前の由来は？</span><svg class="faq-item__chevron" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <div class="faq-item__a">
+              <p>江戸時代の商人の思想家、石田梅岩から取りました。「先も立ち、我も立つ」という梅岩の教えのように、相手にも自分にも良い営業を目指しています。</p>
+              <p>「ばいがん」の読みには、売上の倍を願う「倍願」と、1社ごとの営業の文面でできた売る箱「売函」の意味もこめています。</p>
+            </div>
+          </details>
+        </div>
+        <p class="faq__more"><a class="link" href="https://baigan.third-hero.co.jp/faq/">すべての質問を見る（AIとデータ・送信と法令・料金など）<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+      </div>
+    </section>
+
+    <!-- ========== 9. Final call to action ========== -->
+    <section class="section cta" id="cta" aria-labelledby="cta-title" data-final-cta>
+      <div class="container container--wide">
+        <div class="cta__panel reveal">
+          <div class="cta__deco" aria-hidden="true">
+            <svg class="cta__ume cta__ume--1"><use href="#shape-ume"/></svg>
+            <svg class="cta__ume cta__ume--2"><use href="#shape-ume"/></svg>
+            <svg class="cta__ume cta__ume--3"><use href="#shape-ume"/></svg>
+          </div>
+          <p class="cta__motto">先も立ち、我も立つ</p>
+          <h2 class="cta__title" id="cta-title"><span class="phrase">次の1社から、</span><span class="phrase">提案の営業に。</span></h2>
+          <p class="cta__lead"><span class="phrase">URLを入れるだけで、</span><span class="phrase">問い合わせ先と文面の下書きができます。</span></p>
+          <div class="cta__actions">
+            <a class="btn btn--white btn--xl" href="https://baigan.third-hero.co.jp/app/signup">無料で始める<svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--outlined-white btn--xl" href="https://baigan.third-hero.co.jp/app/login">ログイン</a>
+            <span class="cta__note">カード登録不要</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== Footer ========== -->
+  <footer class="footer">
+    <div class="container container--wide footer__inner">
+      <a class="logo logo--inverse" href="#top" aria-label="梅岩 トップへ">
+        <svg class="logo__mark" aria-hidden="true"><use href="#logo-mark"/></svg>
+        <span class="logo__name">梅岩</span>
+      </a>
+      <nav class="footer__nav" aria-label="フッター">
+        <ul>
+          <li><a href="#how">使い方</a></li>
+          <li><a href="#features">できること</a></li>
+          <li><a href="#pricing">料金</a></li>
+          <li><a href="#faq">よくある質問</a></li>
+        </ul>
+        <ul>
+          <li><a href="https://baigan.third-hero.co.jp/guide/">マニュアル</a></li>
+          <li><a href="https://baigan.third-hero.co.jp/contact/">お問い合わせ</a></li>
+        </ul>
+        <ul>
+          <li><a href="https://baigan.third-hero.co.jp/legal/terms/">利用規約</a></li>
+          <li><a href="https://baigan.third-hero.co.jp/legal/privacy/">個人情報の取扱い</a></li>
+          <li><a href="https://baigan.third-hero.co.jp/legal/tokushoho/">特定商取引法に基づく表記</a></li>
+        </ul>
+      </nav>
+      <p class="footer__company">運営会社 <a href="https://third-hero.co.jp/">株式会社THIRD HERO</a></p>
+    </div>
+    <div class="container container--wide footer__bottom">
+      <small>&copy; 株式会社THIRD HERO</small>
+      <!-- DEMO: 本番では削除してください -->
+      <small class="footer__demo">このページはデザイン提案用のデモです。</small>
+    </div>
+  </footer>
+
+  <!-- Mobile: sticky call to action (shown after the first view) -->
+  <div class="sticky-cta" data-sticky-cta>
+    <a class="btn btn--filled btn--lg btn--block" href="https://baigan.third-hero.co.jp/app/signup">無料で始める<svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </div>
+</body>
+</html>

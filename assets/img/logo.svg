@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 100" role="img" aria-label="梅岩 営業文章AI作成ツール">
+  <g transform="translate(4 8) scale(.84)"><path fill="#B8396B" d="M27.69 19.29A22.55 22.55 0 0 1 72.31 19.29A22.55 22.55 0 0 1 86.1 61.73A22.55 22.55 0 0 1 50 87.96A22.55 22.55 0 0 1 13.9 61.73A22.55 22.55 0 0 1 27.69 19.29Z"/><path fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" d="M50 43.5L50 29M53.82 44.74L58.82 37.86M56.18 47.99L69.97 43.51M56.18 52.01L64.27 54.64M53.82 55.26L62.34 66.99M50 56.5L50 65M46.18 55.26L37.66 66.99M43.82 52.01L35.73 54.64M43.82 47.99L30.03 43.51M46.18 44.74L41.18 37.86"/><g fill="#FFFFFF"><circle cx="50" cy="25.8" r="2.9"/><circle cx="73.02" cy="42.52" r="2.9"/><circle cx="64.22" cy="69.58" r="2.9"/><circle cx="35.78" cy="69.58" r="2.9"/><circle cx="26.98" cy="42.52" r="2.9"/><circle cx="50" cy="50" r="4.2"/></g></g>
+  <text x="104" y="66" font-family="'Hiragino Mincho ProN','Yu Mincho','Noto Serif JP',serif" font-size="52" font-weight="700" fill="#2A1E21" letter-spacing="2">梅岩</text>
+  <rect x="226" y="30" width="2" height="40" rx="1" fill="#E3CDD3"/>
+  <text x="240" y="47" font-family="'Hiragino Sans','Yu Gothic UI','Noto Sans JP',sans-serif" font-size="13" font-weight="700" fill="#5E4B51">営業文章</text>
+  <text x="240" y="66" font-family="'Hiragino Sans','Yu Gothic UI','Noto Sans JP',sans-serif" font-size="13" font-weight="700" fill="#5E4B51">AI作成ツール</text>
+</svg>
